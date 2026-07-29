@@ -1,18 +1,30 @@
-﻿.env
+﻿# Secrets - never commit your real .env
+.env
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 .venv/
 venv/
+
+# HuggingFace / model caches
 *.bin
 *.pt
 *.onnx
-*.html
-*.pdf
+
+# Generated reports (pipeline output at project root - not the curated samples below)
+/*.html
+/*.pdf
 !README.md
+!sample_reports/*.pdf
+
+# Airflow local runtime (if you run standalone here)
 airflow.cfg
 airflow.db
 logs/
+
+# OS / editor junk
 .DS_Store
 .vscode/
 .idea/
