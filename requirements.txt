@@ -1,0 +1,25 @@
+praw==7.7.1
+requests==2.31.0
+python-dotenv==1.0.1
+vaderSentiment==3.3.2
+duckduckgo-search==5.3.1b1
+atproto==0.0.55
+streamlit==1.35.0
+pandas==2.2.2
+plotly==5.22.0
+matplotlib==3.8.4
+pymongo==4.7.2
+xhtml2pdf==0.2.16
+
+# --- Advanced NLP stack (new) ---
+transformers==4.41.2          # FinBERT / RoBERTa sentiment models
+torch==2.3.1                  # backend for transformers (CPU is fine)
+scikit-learn==1.5.0           # LDA topic modeling, TF-IDF dedup, cosine similarity
+scipy==1.13.1                 # numeric backend for sklearn / z-score / EWMA
+numpy==1.26.4
+spacy==3.7.5                  # NER (athletes, execs, products, campaigns)
+# after installing spacy, run: python -m spacy download en_core_web_sm
+
+# Optional (heavier) upgrades — enable only if you want them, both are drop-in:
+# bertopic==0.16.3            # swap in for topics.py's BERTopic path (needs umap-learn, hdbscan)
+# prophet==1.1.5               # swap in for anomaly.py's Prophet path (needs cmdstanpy)
