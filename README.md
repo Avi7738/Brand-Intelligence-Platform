@@ -34,7 +34,7 @@ Most social-listening tools are paid SaaS products with opaque scoring logic. Th
 |---|---|
 | **Multi-source scraping** | Reddit (PRAW), NewsData.io, YouTube comments, DuckDuckGo web search, Bluesky, Finnhub (company news), GNews |
 | **Deduplication** | TF-IDF + cosine similarity collapses syndicated/near-duplicate news articles before they inflate mention counts (`dedup.py`) |
-| **Sentiment scoring** | FinBERT (financial/news text) + RoBERTa (social/informal text) via 🤗 Transformers, routed automatically by source; VADER available as a lightweight offline fallback (`sentiment.py`) |
+| **Sentiment scoring** | FinBERT (financial/news text) + RoBERTa (social/informal text) via Transformers, routed automatically by source; VADER available as a lightweight offline fallback (`sentiment.py`) |
 | **Source-weighted sentiment** | Trusted publishers (news wires, Finnhub) are weighted higher than low-signal sources in the overall score (`config.SOURCE_TRUST_WEIGHTS`) |
 | **Topic modeling** | LDA (scikit-learn, default) or BERTopic (optional) — surfaces *what* people are discussing, independent of tone (`topics.py`) |
 | **Named Entity Recognition** | spaCy extracts athletes/executives (PERSON), sponsors/competitors (ORG), and products/campaigns (PRODUCT) co-occurring with brand mentions (`ner.py`) |
@@ -79,8 +79,8 @@ Most social-listening tools are paid SaaS products with opaque scoring logic. Th
 
 | Task | Model / Method | Library |
 |---|---|---|
-| Sentiment (social/informal text) | `cardiffnlp/twitter-roberta-base-sentiment-latest` | 🤗 Transformers |
-| Sentiment (financial/news text) | `ProsusAI/finbert` | 🤗 Transformers |
+| Sentiment (social/informal text) | `cardiffnlp/twitter-roberta-base-sentiment-latest` | Transformers |
+| Sentiment (financial/news text) | `ProsusAI/finbert` | Transformers |
 | Sentiment (offline fallback) | VADER lexicon | `vaderSentiment` |
 | Deduplication | TF-IDF vectorization + cosine similarity | `scikit-learn` |
 | Topic modeling (default) | Latent Dirichlet Allocation (LDA) | `scikit-learn` |
@@ -265,4 +265,4 @@ This project is provided as-is for educational and portfolio purposes. Add a `LI
 
 ---
 
-<p align="center">Built with Python, Streamlit, MongoDB, and open-source NLP models.</p>
+<p align="center">Built with Python, Streamlit, MongoDB, Apache Airflow and open-source NLP models.</p>
