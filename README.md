@@ -1,4 +1,4 @@
-# 🛡️ Brand Intel — Multi-Platform Brand Intelligence & Crisis Alert System
+# Brand Intel — Multi-Platform Brand Intelligence & Crisis Alert System
 
 A social-listening and brand-monitoring pipeline that collects brand mentions from **7 free data sources**, scores their sentiment with transformer models, benchmarks a brand against its competitors, detects sentiment "crisis" spikes automatically, and ships the results as an interactive dashboard and/or an emailed HTML/PDF report.
 
